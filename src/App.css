@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("https://c.files.bbci.co.uk/1638B/production/_127791019_gettyimages-1189804175.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.page-container {
+  flex: 1;
+  padding: 20px;
+  margin: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* NAVBAR */
+nav {
+  background: #b30000;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 5px solid #800000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: rgba(255,255,255,0.8);
+  border-right: 4px solid #b30000;
+  padding: 20px;
+}
+
+/* SOCIAL BAR */
+.socialbar {
+  width: 100px;
+  background: rgba(255,255,255,0.8);
+  border-left: 4px solid #b30000;
+  padding: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #b30000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}

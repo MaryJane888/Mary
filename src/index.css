@@ -1,0 +1,43 @@
+.container-app {
+  width: 90%;
+  margin: auto;
+  font-family: Arial;
+  background: #ba0404;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+}
+
+.menu a {
+  margin: 0 15px;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+}
+
+.sidebar {
+  width: 20%;
+}
+
+.social {
+  width: 20%;
+}
+
+.contenido {
+  flex: 1;
+  background: green;
+}
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px;
+  background: #ba0404;
+}
+.header{
+  background: red;
+}
